@@ -1,0 +1,7 @@
+corridor,mode,service,from,to,departure_local,arrival_local,arrival_day_offset,terminal_minutes,source
+Ahmedabad–Delhi,rail,12957,SBIB,NDLS,19:20,07:30,1,730,https://www.railyatri.in/time-table/12957
+Ahmedabad–Delhi,air,AI1121,AMD,DEL,20:20,22:05,0,105,https://www.airindia.com/in/en/newsroom/press-release/Air-India-launches-Easy-Connect-flights-from-Ahmedabad-connecting-Gujarat-to-26-global-destinations.html
+Ahmedabad–Delhi,pod,scenario,,,,,,84.69,60*1.15*778/700+8
+Hyderabad–Mumbai,rail,12702,Hyderabad Deccan,CSMT,14:55,04:55,1,840,https://www.railyatri.in/time-table/12702
+Hyderabad–Mumbai,air,6E5099,HYD,BOM,14:10,15:55,0,105,https://flyteam.jp/en/airline_route/hyd_bom/flight_schedule
+Hyderabad–Mumbai,pod,scenario,,,,,,69.21,60*1.15*621/700+8

@@ -1,0 +1,20 @@
+input,base_value,unit,status,source_or_derivation,where_used,what_would_validate_or_replace_it
+annual_air_journeys,18 directional sums,journeys FY2024-25,transcribed observation,DGCA Table 5.01 accessible mirror row IDs in verified_traffic.csv,selection and demand proxy,compare each row against original DGCA publisher table
+urban_agglomeration_population,14 endpoint values,persons 2011,checked provisional series,Ministry annual report 2011-12 Table 20 and endpoint_source_audit.csv,eligibility and population proxy,compare across release vintages if switching to final Census tables
+great_circle_distance,18 rounded values,km,derived from city centres,corridor_distances.csv,selection and physical models,archive coordinates and independently recompute before precision use
+airport_degree,endpoint counts,distinct annual city-pair links,recounted proxy,835 rows of DGCA Table 5.01 accessible copy with self-links excluded; see endpoint_link_rows.csv,network connectivity,authenticate publisher original and obtain airport-level frequency data
+aviation_intensity,0.15942,kg CO2 per passenger-km,published UK proxy,UK DESNZ 2024 domestic aviation factor,operating carbon,Indian corridor-specific airline fleet occupancy and flight schedule response
+pod_energy_low,42,Wh per occupied passenger-km,published preliminary design,Hardt product specifications at 70 percent occupancy,operating carbon and variable energy,measured energy per trip including propulsion vacuum and terminals at observed occupancy
+pod_energy_crosscheck,43.71,Wh per occupied passenger-km,independent design scenario,Radeck et al. 2024 integrated system at different operating point,scale check only,same duty cycle and occupancy comparison
+pod_energy_high,196.39,Wh per occupied passenger-km,published design scenario,Hirde et al. 707 kJ per passenger-km divided by 3.6,carbon stress case,measured corridor energy with full system boundary
+grid_average,0.710,kg CO2 per kWh,published Indian statistic,CEA Baseline Database v21 generation-weighted FY2024-25,reference operating carbon,contracted supply and marginal generation by time of use
+grid_build_margin,0.512,kg CO2 per kWh,published alternative statistic,CEA Baseline Database v21 build margin,lower-carbon sensitivity only,demonstrate electricity supply boundary and dispatch
+alignment_multiplier,1.15,route km per great-circle km,scenario,team route deviation assumption with 1.05 and 1.30 sensitivity,time cost and emissions,surveyed alignment with stations land and geology
+air_capture,0.30,share of annual observed air market,scenario,team choice with 0.15 and 0.60 sensitivity,annual carbon and conditional fare,stated-preference and revealed-preference studies plus service model
+station_access,35,minutes per terminal,scenario,team door-to-door input,time comparison,geocoded origin destination access survey and station locations
+capital_unit_cost,352,crore INR per route-km,scenario stress input,team stress input compared qualitatively with Premsagar and EC review,fare recovery,bill of quantities and independent India-specific cost estimate
+fare,4.4,INR per passenger-km,promoter proposal,Hardt Ahmedabad-New Delhi study,break-even journeys and fares,local willingness-to-pay survey and competing fares
+real_discount_rate,0.08,annual real share,scenario,team financial convention,capital recovery,appraisal authority social discount rate and financing plan
+asset_life,30,years,scenario,team financial convention,capital recovery,asset specific component lives renewal cost and residual value
+fixed_maintenance_share,0.015,share of capital per year,scenario,team financial convention,annual fixed charge,detailed operations and maintenance budget
+electricity_price,7,INR per kWh,scenario,team tariff input,energy cost per passenger-km,project electricity contract and hourly demand profile
